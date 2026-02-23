@@ -42,7 +42,7 @@ export function SearchBar() {
       try {
         const response = await moviesApi.searchMulti(query);
         const filtered = response.results
-          .filter((item: any) => item.media_type === "movie" || item.media_type === "tv")
+          .filter((item: { media_type: string }) => item.media_type === "movie" || item.media_type === "tv")
           .slice(0, 8);
         setResults(filtered);
         setIsOpen(true);

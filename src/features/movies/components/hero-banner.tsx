@@ -66,10 +66,13 @@ export function HeroBanner({ items, type, trailerKeys = [] }: HeroBannerProps) {
         >
           {currentItem.backdrop_path && (
             <div className="relative w-full h-full">
-              <img
+              <Image
                 src={`https://image.tmdb.org/t/p/original${currentItem.backdrop_path}`}
                 alt={title}
                 className="w-full h-full object-cover"
+                fill
+                priority
+                sizes="100vw"
               />
               {/* Enhanced Gradient overlays */}
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0414] via-[#0a0414]/70 to-transparent" />

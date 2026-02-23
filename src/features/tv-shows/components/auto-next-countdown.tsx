@@ -138,10 +138,12 @@ export function AutoNextCountdown({
                 {/* Episode Thumbnail */}
                 <div className="relative w-48 h-28 shrink-0">
                   {nextEpisode.still_path ? (
-                    <img
+                    <Image
                       src={`https://image.tmdb.org/t/p/w300${nextEpisode.still_path}`}
                       alt={nextEpisode.name}
                       className="w-full h-full object-cover rounded-lg"
+                      fill
+                      sizes="192px"
                     />
                   ) : (
                     <div className="w-full h-full bg-gray-800 rounded-lg flex items-center justify-center">
