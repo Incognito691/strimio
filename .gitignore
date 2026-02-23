@@ -1,0 +1,139 @@
+
+# Node
+node_modules/
+.env*
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+build/
+
+
+# Misc
+*.swp
+*.swo
+*.bak
+
+# VS Code
+.vscode/
+
+# Test
+coverage/
+
+# Public
+public/*.mp4
+public/*.mov
+public/*.avi
+
+# Ignore local environment files
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Ignore output
+out/
+
+# Ignore Prisma
+prisma/migrations/
+
+# Ignore package lock files
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Ignore next image cache
+.next/cache/
+
+# Ignore Clerk secrets
+.clerk/
+
+# Ignore PostCSS cache
+.postcssrc.js
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore npm debug logs
+npm-debug.log*
+
+# Ignore coverage
+coverage/
+
+# Ignore SASS cache
+.sass-cache/
+
+# Ignore storybook
+storybook-static/
+
+# Ignore vercel
+.vercel/
+
+# Ignore local backups
+*.backup
+
+# Ignore old files
+*.old
+
+# Ignore test snapshots
+__snapshots__/
+
+# Ignore JetBrains IDEs
+.idea/
+
+# Ignore Windows
+*.exe
+*.dll
+
+# Ignore macOS
+*.dmg
+
+# Ignore Linux
+*.AppImage
+
+# Ignore Python
+*.pyc
+__pycache__/
+
+# Ignore PHP
+*.php
+
+# Ignore images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# Ignore video
+*.mp4
+*.mov
+*.avi
+
+# Ignore audio
+*.mp3
+*.wav
+*.ogg
+
+# Ignore fonts
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Ignore archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Ignore markdown preview
+*.md.preview
