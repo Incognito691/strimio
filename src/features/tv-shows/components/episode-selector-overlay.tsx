@@ -179,10 +179,12 @@ export function EpisodeSelectorOverlay({
                           {/* Episode Thumbnail */}
                           <div className="relative aspect-video bg-gray-900">
                             {episode.still_path ? (
-                              <img
+                              <Image
                                 src={getImageUrl(episode.still_path, "w500")}
                                 alt={episode.name}
                                 className="w-full h-full object-cover"
+                                fill
+                                sizes="100vw"
                               />
                             ) : (
                               <div className="w-full h-full flex items-center justify-center">

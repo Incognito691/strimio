@@ -30,7 +30,7 @@ interface MoviesGenreNavProps {
   selectedSort?: string;
 }
 
-const genreIcons: Record<string, any> = {
+const genreIcons: Record<string, React.ElementType> = {
   Action: Swords,
   Adventure: Sparkles,
   Animation: Sparkles,

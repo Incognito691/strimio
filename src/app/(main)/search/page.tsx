@@ -23,7 +23,7 @@ export default function SearchPage() {
   const initialQuery = searchParams.get("q") || "";
   const [query, setQuery] = useState(initialQuery);
   const [activeTab, setActiveTab] = useState<"all" | "movies" | "tv">("all");
-  const [trendingMovies, setTrendingMovies] = useState<any[]>([]);
+  const [trendingMovies, setTrendingMovies] = useState<unknown[]>([]);
 
   const movieQuery = useSearchMovies(query);
   const tvQuery = useSearchTV(query);
@@ -306,7 +306,7 @@ export default function SearchPage() {
             <div className="text-center space-y-2">
               <h2 className="font-outfit text-3xl font-bold text-white">No Results Found</h2>
               <p className="text-gray-400 max-w-md">
-                We couldn't find anything matching "{query}". Try different keywords or check your spelling.
+                We couldn&apos;t find anything matching &quot;{query}&quot;. Try different keywords or check your spelling.
               </p>
             </div>
           </motion.div>

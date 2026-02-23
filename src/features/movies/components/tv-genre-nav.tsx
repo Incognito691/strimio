@@ -35,7 +35,7 @@ interface TVGenreNavProps {
   selectedSort?: string;
 }
 
-const genreIcons: Record<string, any> = {
+const genreIcons: Record<string, React.ElementType> = {
   "Action & Adventure": Swords,
   Animation: Sparkles,
   Comedy: Laugh,

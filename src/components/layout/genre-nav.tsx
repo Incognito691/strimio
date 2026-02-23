@@ -29,7 +29,7 @@ interface GenreNavProps {
 }
 
 // Icon mapping for common genres
-const genreIcons: Record<string, any> = {
+const genreIcons: Record<string, React.ElementType> = {
   "Action": Swords,
   "Adventure": Sparkles,
   "Animation": Sparkles,
